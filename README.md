@@ -1,5 +1,5 @@
 <<<<<<< HEAD
 ## netlify link:
 
-[hooks](projecthooks.netlify.app_)
+[hooks](projecthooks.netlify.app)
 
